@@ -10,6 +10,8 @@ tags:
 ---
 {{< katex >}}
 
+{{< figure src="featured.png" alt="A reconstructed person in a shirt, jacket and trousers, with the three garments shown separately beside them" caption="LGN rebuilds each garment as its own 3D layer: the shirt, the open jacket over it, and the trousers." >}}
+
 Look at a photo of someone in a shirt with an open jacket over it. You know without thinking that there are two garments, that the jacket sits outside the shirt, and that the shirt carries on under the jacket where you can't see it.
 
 Most methods that rebuild a clothed person from one image don't know any of that. Some produce a single surface: body and clothes fused into one shell, so you can't take the jacket off. Others produce several garments, but nothing stops the shirt from poking through the jacket, or the jacket from sinking into the body.
