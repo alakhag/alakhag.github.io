@@ -30,7 +30,7 @@ I'm a research engineer in 3D computer vision. I reconstruct people, garments, a
 
 **Chief Science Officer, Digi-Clone** · Dec 2026 – present
 
-I lead science and R&D for Digi-Clone's 3D virtual try-on product, leading the R&D funded by the company's NSF SBIR Phase I award; I built the product's technical MVP under it.
+I lead science and R&D for Digi-Clone's 3D virtual try-on product, including the R&D funded by the company's NSF SBIR Phase I award; I built the product's technical MVP under it.
 
 - **Two photos → a 3D body.** It fits a parametric body model from a front photo, a side photo, and tape measurements.
 - **Garments on bodies.** It places sewing-pattern panels on the avatar and drapes them with cloth simulation, across size-graded women's and men's garments.
