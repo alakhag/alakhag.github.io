@@ -5,13 +5,13 @@ title = "Alakh Aggarwal"
 
 [params]
   copyright = "© { year } Alakh Aggarwal · Background photo by [Pawel Czerwinski](https://unsplash.com/@pawel_czerwinski) on [Unsplash](https://unsplash.com/photos/an-abstract-black-background-with-wavy-lines-5mhH4db_79I)"
-  description = "Alakh Aggarwal, research engineer in 3D computer vision. Ph.D., UT Dallas; CVM 2025 Best Paper. 3D reconstruction, neural rendering, virtual try-on."
+  description = "Alakh Aggarwal, Chief Science Officer at Digi-Clone; 3D computer vision. Ph.D., UT Dallas; CVM 2025 Best Paper. 3D reconstruction, neural rendering, virtual try-on."
 
 [params.author]
   name = "Alakh Aggarwal"
   image = "img/profile.jpg"
   headline = "Seeing what the camera can't."
-  bio = "Senior Research Engineer at Digi-Clone · Ph.D., UT Dallas · Dallas, TX"
+  bio = "Chief Science Officer at Digi-Clone · Ph.D., UT Dallas · Dallas, TX"
   links = [
     { email = "mailto:alakh1997@gmail.com" },
     { google-scholar = "https://scholar.google.com/citations?user=X9XBBCcAAAAJ" },

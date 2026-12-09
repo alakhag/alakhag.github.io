@@ -1,6 +1,6 @@
 ---
 title: "Alakh Aggarwal"
-description: "Alakh Aggarwal, research engineer in 3D computer vision. Ph.D., UT Dallas; CVM 2025 Best Paper. 3D reconstruction, neural rendering, virtual try-on."
+description: "Alakh Aggarwal, Chief Science Officer at Digi-Clone; 3D computer vision. Ph.D., UT Dallas; CVM 2025 Best Paper. 3D reconstruction, neural rendering, virtual try-on."
 aliases: ["/home/", "/about/", "/about.html"]
 ---
 <div class="text-left">
@@ -28,9 +28,9 @@ I'm a research engineer in 3D computer vision. I reconstruct people, garments, a
 
 ## Now
 
-**Senior Research Engineer, Digi-Clone** · Sep 2025 – present
+**Chief Science Officer, Digi-Clone** · Dec 2026 – present
 
-I'm the sole R&D engineer on a 3D virtual try-on product, leading the R&D funded by the company's NSF SBIR Phase I award; I built the product's technical MVP under it.
+I lead science and R&D for Digi-Clone's 3D virtual try-on product, leading the R&D funded by the company's NSF SBIR Phase I award; I built the product's technical MVP under it.
 
 - **Two photos → a 3D body.** It fits a parametric body model from a front photo, a side photo, and tape measurements.
 - **Garments on bodies.** It places sewing-pattern panels on the avatar and drapes them with cloth simulation, across size-graded women's and men's garments.
@@ -48,7 +48,10 @@ I'm the sole R&D engineer on a 3D virtual try-on product, leading the R&D funded
 ## Experience
 
 {{< timeline >}}
-{{< timelineItem icon="code" header="Senior Research Engineer" badge="2025 – present" subheader="Digi-Clone · remote (Atlanta)" >}}
+{{< timelineItem icon="code" header="Chief Science Officer" badge="2026 – present" subheader="Digi-Clone · remote (Atlanta)" >}}
+Leads science and R&D for Digi-Clone's 3D virtual try-on product.
+{{< /timelineItem >}}
+{{< timelineItem icon="code" header="Senior Research Engineer" badge="2025 – 2026" subheader="Digi-Clone · remote (Atlanta)" >}}
 R&D for a 3D virtual try-on product: body estimation from photos, garment placement, and cloth draping.
 {{< /timelineItem >}}
 {{< timelineItem icon="graduation-cap" header="Ph.D., Computer Science" badge="2019 – 2025" subheader="UT Dallas · Computer Graphics & Animation Lab" >}}
@@ -67,6 +70,7 @@ Joined with JEE Advanced All-India Rank 835.
 
 ## News
 
+- **Dec 2026:** Became Chief Science Officer at Digi-Clone.
 - **Oct 2025:** Defended my Ph.D. thesis, "Learning Complex Occlusion-Aware 3D Representations from Human-Object Interactions."
 - **Sep 2025:** Joined Digi-Clone as Senior Research Engineer, leading R&D for 3D virtual try-on.
 - **Aug 2025:** Digi-Clone received an NSF SBIR Phase I award.
